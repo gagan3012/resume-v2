@@ -1,0 +1,381 @@
+% \documentclass[]{resume-openfont}
+
+% \pagestyle{fancy}
+% \resetHeaderAndFooter
+
+% %--------------------------------------------------------------
+% % Convenience command - make it easy to fill template
+
+% % Create job position command. Parameters: company, position, location, when
+% \newcommand{\resumeHeading}[4]{\runsubsection{\uppercase{#1}}\descript{ | #2}\hfill\location{#3 | #4}\fakeNewLine}
+
+% % \newcommand{\paperHeading}[5]{%
+% %   \runsubsection{\uppercase{#1}}%
+% %   \descript{ | #2}% title and subtitle
+% %   \ifthenelse{\equal{#5}{}}{}{%
+% %     \quad\textit{#5}% authors, only printed if non‐empty
+% %   }%
+% %   \hfill\location{#3 | #4}% location and date
+% %   \fakeNewLine
+% % }
+
+% % Create education heading. Parameters: Name, degree, location, when
+% \newcommand{\educationHeading}[4]{\runsubsection{#1}\hspace*{\fill}  \location{#3 | #4}\\
+% \descript{#2}\fakeNewLine}
+
+% % Create project heading. Parameters: Name, link, Tech stack
+% \newcommand{\projectHeading}[3]{\Project{#1}{#2}
+% \descript{#3}\\}
+
+% \newcommand{\paperHeading}[4]{\Project{#1}{#2}
+% \descript{#3}\\
+% \textit{#4}\\}
+
+% \newcommand{\projectHeadingWithDate}[4]{\Project{#1}{#2}
+% \descript{#3 | #4}\\}
+
+% % Parameters: courses
+% \newcommand{\courseWork}[1]{\textbf{Coursework:} #1}
+
+% % Parameters: courses
+% \newcommand{\teacherAssistant}[1]{\textbf{Teacher Assistant (TA):} #1}
+ 
+% %--------------------------------------------------------------
+% \begin{document}
+
+% %--------------------------------------------------------------
+% %     Profile
+% %--------------------------------------------------------------
+% \newcommand{\yourName}{Gagan Bhatia}
+% \newcommand{\yourWebsite}{github.com/yourusername}
+% \newcommand{\yourWebsiteLink}{https://github.com/yourusername}
+% \newcommand{\yourEmail}{gbhatia880@gmail.com}
+% \newcommand{\yourPhone}{1-234-567-890}
+% \newcommand{\githubUserName}{gagan3012}
+% \newcommand{\linkedInUserName}{gaganbhatiaml}
+
+% % \begin{center}
+% %     \Huge \scshape \latoRegular{\yourName} \\ \vspace{1pt}
+% %     \small \href{mailto:\yourEmail}{\underline{\yourEmail}}  $|$ 
+% %     \href{https://www.linkedin.com/in/\linkedInUserName}{\underline{linkedIn/\linkedInUserName}} $|$
+% %     \href{https://github.com/\githubUserName}{\underline{github/\githubUserName}} 
+% % \end{center}
+
+% \begin{center}
+%     {\Huge \scshape \latoRegular{\yourName}} \\ \vspace{3pt}
+%     \large
+%     \href{mailto:gbhatia880@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{\yourEmail}} ~ \aiGoogleScholar\
+%     \href{https://www.linkedin.com/in/gaganbhatiaml}{\raisebox{-0.2\height}\faLinkedin\ \underline{\linkedInUserName}}  ~
+%     \href{https://scholar.google.com/citations?user=2Z0KWkEAAAAJ&hl=en}{\raisebox{-0.2\height}\faGooglePlusSquare\ \underline{scholar.google.com/gagan-bhatia}}
+% \end{center}
+
+% %--------------------------------------------------------------
+% %     Experience
+% %--------------------------------------------------------------
+
+% \section{Experience}
+% \resumeHeading{University of Aberdeen}{Research Assistant}{Aberdeen, UK}{March 2025 – May 2025}
+% \begin{bullets}
+%     \item Building systems to interpret and understand why and how LLMs understand dates and time.
+%     \item Designing frameworks to perform human evaluations to understand how using RLHF can improve LLMs. 
+%     \item Working on building frameworks to improve explainability and interpretability in large language models. 
+% \end{bullets}
+% \sectionsep
+% \resumeHeading{University of British Columbia}{Research Assistant}{Vancouver, CA}{Sept. 2022 – Sept. 2024}
+% \begin{bullets}
+%     \item Created Arabic handwriting recognition, Grammar correction and improved results by 3 points.
+%     \item Building LLMs based in low resource languages and focusing on improving current LLM evaluation methods.
+%     \item Developed PolyDeDupe, a Python package for efficient multilingual data deduplication
+%     \item Working on building efficient LLMs for Healthcare, Social interaction and financial usage using Llama 3 models.
+% \end{bullets}
+% \sectionsep
+
+% \resumeHeading{Xtract One}{Machine Learning Engineer}{Toronto, CA}{October 2021 – September 2022}
+% \begin{bullets}
+%     \item Designed an Image Manipulation detection system using VIT and integrated it with Canadian defence systems.
+%     \item Built State-of-the-Art models for Image captioning, table recognition, OCR models and deployed them to AWS.
+%     \item Developed NLP pipeline for fake news detection along with zero-shot topic modelling model for analysis for the UN.
+% \end{bullets}
+% \sectionsep
+
+% \resumeHeading{UME Academy}{Software Engineer}{Vancouver, CA}{January 2022 – April 2022}
+% \begin{bullets}
+%     \item Developed AWS AppSync APIs to work with reinforcement learning agents in real time.
+%     \item Updated the backend using GraphQL instead of UDP and improved real-time performance by 33\%.
+%     \item Improved performance of system by 25\% by speeding up all APIs using innovative data structures.
+% \end{bullets}
+% \sectionsep
+
+% \resumeHeading{Amazon Web Services}{Software Engineer}{Vancouver, CA}{May 2021 – December 2021}
+% \begin{bullets}
+%     \item Improved the AWS Lex API to generate better responses and improved user experience by 10\%
+%     \item Implemented models based on XGBoost to detect Heart failure symptoms from user-data.
+%     \item Improved BERT based text classification models to optimize them for large scale usage on AWS Sagemaker.
+% \end{bullets}
+% \sectionsep
+
+% \resumeHeading{QCRI}{Research Assistant}{Doha, Qatar}{December 2020 – May 2021}
+% \begin{bullets}
+%     \item Built an ML Classifier to classify phishing Cryptocurrency websites using Random Forest and XGBoost.
+%     \item Designed a Deep-Learning based LSTM system to enhance the model.
+% \end{bullets}
+% \sectionsep
+
+% \resumeHeading{Omdena}{Machine Learning Engineer}{Remote}{September 2019 – July 2021}
+% \begin{bullets}
+%     \item Launched a Google Search Grants Analysis using Apify, SpaCy, Transformers, and GPT-2 Models.
+%     \item Designed a Content-based recommendation system using the Facebook StarSpace and FastText Word embeddings.
+% \end{bullets}
+% \sectionsep
+
+% %--------------------------------------------------------------
+% %     Education
+% %--------------------------------------------------------------
+% \section{Education}
+% \educationHeading{University of Aberdeen}{MSc. Artificial Intelligence}{Aberdeen, UK}{2024 - Aug 2025} 
+% \\
+% % \sectionsep
+% % \educationHeading{University of British Columbia}{BASc. Electrical and Computer Engineering}{Vancouver, CA}{2018 - 2023} 
+
+% %--------------------------------------------------------------
+% %     Publications
+% %--------------------------------------------------------------
+
+% \section{Publications}
+% \paperHeading{Date Fragments: A Hidden Bottleneck of Tokenization for Temporal Reasoning}
+% {https://arxiv.org/abs/2505.16088}
+% {Arxiv Preprint}
+% {\textbf{Gagan Bhatia}, Maxime Peyrard, Wei Zhao}
+% \paperHeading{Swan: Dialect-Aware, Arabic-Centric Cross-Cultural Embedding Models and Benchmarks}
+% {https://aclanthology.org/2025.findings-naacl.263/}
+% {NAACL 2025}
+% {\textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Abdellah El Mekki, Fakhraddin Alwajih, Muhammad Abdul-Mageed}
+% \paperHeading{DateLogicQA: Benchmarking Temporal Biases in Large Language Models}
+% {https://aclanthology.org/2025.naacl-srw.32/}
+% {NAACL SRW 2025}
+% {\textbf{Gagan Bhatia}, Ming Ze Tang, Cristina Mahanta, Madiha Kazi}
+% \paperHeading{FinTral: Powerful Multimodal Financial Large Language Models}
+% {https://aclanthology.org/2024.findings-acl.774/}
+% {ACL 2024}
+% {\textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Hasan Cavusoglu, Muhammad Abdul-Mageed}
+% \paperHeading{Peacock: A Family of Arabic Multimodal Large Language Models and Benchmarks}
+% {https://aclanthology.org/2024.acl-long.689/}
+% {ACL 2024}
+% {Fakhraddin Alwajih, El Moatez Billah Nagoudi, \textbf{Gagan Bhatia}, Abdelrahman Mohamed, Muhammad Abdul-Mageed}
+% \paperHeading{Dallah: A Dialect-Aware Multimodal Large Language Model for Arabic}
+% {https://aclanthology.org/2024.arabicnlp-1.27/}
+% {ArabicNLP 2024}
+% {Fakhraddin Alwajih, \textbf{Gagan Bhatia}, Muhammad Abdul-Mageed}
+% \paperHeading{Qalam: A Foundation Model for Arabic Optical Character and Handwriting Recognition}
+% {https://aclanthology.org/2024.arabicnlp-1.19/}
+% {ArabicNLP 2024}
+% {\textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Fakhraddin Alwajih, Muhammad Abdul-Mageed}
+% \paperHeading{Beyond English: Evaluating LLMs for Arabic Grammatical Error Correction}
+% {https://aclanthology.org/2023.arabicnlp-1.9/}
+% {ArabicNLP 2023}
+% {Sang Yun Kwon, \textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Muhammad Abdul-Mageed}
+% \paperHeading{SIDLR: Slot and Intent Detection Models for Low-Resource Language Varieties
+% }
+% {https://aclanthology.org/2023.vardial-1.24/}
+% {VarDial 2023}
+% {Sang Yun Kwon, \textbf{Gagan Bhatia}, Elmoatez Billah Nagoudi, Alcides Alcoba Inciarte, Muhammad Abdul-mageed}
+% \sectionsep
+
+% \section{Leadership}
+% \resumeHeading{Jack.Org}{Mental Health Advocate}{Canada}{2020 - 2024}
+% \resumeHeading{Google DSC UBC}{President and Founder}{Canada}{2020 - 2022}
+% \sectionsep
+
+% %--------------------------------------------------------------
+% %     Skills
+% %--------------------------------------------------------------
+% \section{Skills}
+% \begin{skillList}
+%     \singleItem{\textbf{Programming Languages:}}{Python, C++, Java, C, Golang, Swift, SQL, Node.js, React.js}
+%     \\
+%     \singleItem{\textbf{Machine Learning:}}{PyTorch, TensorFlow, Jax, CUDA, Transformers, LLMs}
+%     \\
+%     \singleItem{\textbf{Cloud \& Databases:}}{AWS, GCP, Azure, MongoDB, Docker}
+% \end{skillList}
+% \sectionsep
+
+% \end{document}
+
+\documentclass[]{resume-openfont}
+
+\pagestyle{fancy}
+\resetHeaderAndFooter
+\usepackage{academicons}
+
+%--------------------------------------------------------------
+% Preamble & Custom Commands from your .cls file are used below
+%--------------------------------------------------------------
+\newcommand{\resumeHeading}[4]{\runsubsection{\uppercase{#1}}\descript{ | #2}\hfill\location{#3 | #4}\fakeNewLine}
+\newcommand{\educationHeading}[4]{\runsubsection{#1}\hspace*{\fill}  \location{#3 | #4}\\
+\descript{#2}\fakeNewLine}
+\newcommand{\projectHeading}[3]{\Project{#1}{#2}
+\descript{#3}\\}
+\newcommand{\paperHeading}[4]{\Project{#1}{#2}
+\descript{#3}\\
+\textit{#4}\\}
+\newcommand{\projectHeadingWithDate}[4]{\Project{#1}{#2}
+\descript{#3 | #4}\\}
+\newcommand{\courseWork}[1]{\textbf{Coursework:} #1}
+\newcommand{\teacherAssistant}[1]{\textbf{Teacher Assistant (TA):} #1}
+ 
+%--------------------------------------------------------------
+\begin{document}
+
+%--------------------------------------------------------------
+%   Profile Info
+%--------------------------------------------------------------
+\newcommand{\yourName}{Gagan Bhatia}
+\newcommand{\yourEmail}{gbhatia880@gmail.com}
+\newcommand{\githubUserName}{gagan3012}
+\newcommand{\linkedInUserName}{gaganbhatiaml}
+
+% --- HEADER ---
+\begin{center}
+    {\Huge \scshape \latoRegular{\yourName}} \\ \vspace{4pt}
+    \large
+    \href{mailto:gbhatia880@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{\yourEmail}} \quad
+    \href{https://www.linkedin.com/in/gaganbhatiaml}{\raisebox{-0.2\height}\faLinkedin\ \underline{\linkedInUserName}} \quad
+    \href{https://github.com/\githubUserName}{\raisebox{-0.2\height}\faGithub\ \underline{\githubUserName}} \quad
+    \href{https://scholar.google.com/citations?user=2Z0KWkEAAAAJ&hl=en}{\raisebox{-0.2\height}\aiGoogleScholar\ \underline{Google Scholar}}
+\end{center}
+
+%--------------------------------------------------------------
+%   Experience (Now the first section)
+%--------------------------------------------------------------
+\section{Experience}
+\resumeHeading{Qatar Computing Research Institute}{Research Scientist}{Doha, QA}{Sept 2025 – March 2026}
+\begin{bullets}
+    \item Designed agentic RAG architectures with structured tool-calling for iterative evidence retrieval and answer revision, achieving SOTA faithfulness.
+    % \item Developed \textbf{OmniScore}, a family of deterministic sub-1B learned metrics for multilingual text evaluation, approximating LLM-judge behaviour at a fraction of the latency and with reproducible scoring.
+    \item Contributed retrieval and verification components to a multi-agent QA platform deployed in production, serving 1.9M+ requests in under a year.
+\end{bullets}
+\sectionsep
+\sectionsep
+\resumeHeading{University of Aberdeen}{Research Assistant}{Aberdeen, UK}{Mar 2025 – Oct 2025}
+\begin{bullets}
+    % \item Designed and built a Python-based framework using PyTorch to systematically evaluate temporal reasoning failures in LLMs, identifying date tokenisation as a primary bottleneck. (\textbf{DateLogicQA})
+    \item Implemented attention-based interpretability methods to deliver actionable insights for improving LLM architecture. (\textbf{Date Fragements})
+    \item Designed Agentic AI frameworks and workflows for efficient data extraction from large documents in medical and financial domains 
+\end{bullets}
+\sectionsep
+\resumeHeading{University of British Columbia}{Research Assistant}{Vancouver, CA}{Sept 2022 – Sept 2024}
+\begin{bullets}
+    \item Engineered and trained a foundation model (\textbf{Qalam}) for Arabic OCR, achieving a 3-point F1 score improvement over SOTA and creating a deployable asset for digital humanities.
+    \item Built and benchmarked multimodal LLMs (\textbf{FinTral}) using distributed training on a multi-GPU cluster.
+    % \item Developed and published \textbf{PolyDeDupe}, a Python package that improved the efficiency of multilingual data cleaning pipelines by 40\%.
+\end{bullets}
+\sectionsep
+\resumeHeading{Xtract One}{Machine Learning Engineer}{Toronto, CA}{Oct 2021 – Sept 2022}
+\begin{bullets}
+    \item Owned the full lifecycle of a Vision Transformer (ViT) system for image manipulation detection, from training to deployment via a REST API on AWS for a national defense client.
+    \item Architected and deployed a scalable document intelligence pipeline on AWS processing over 10,000 documents daily, automating OCR, table, and text extraction.
+\end{bullets}
+% \sectionsep
+% \resumeHeading{UME Academy}{Software Engineer}{Vancouver, CA}{Jan 2022 – Apr 2022}
+% \begin{bullets}
+%     \item Led backend migration from UDP to GraphQL APIs using AWS AppSync, improving real-time data throughput by 33\% for a reinforcement learning platform.
+%     \item Optimized system-wide API latency by 25\% by implementing high-performance in-memory data structures.
+% \end{bullets}
+\sectionsep
+\resumeHeading{Amazon Web Services}{Software Engineer}{Vancouver, CA}{May 2021 – Dec 2021}
+\begin{bullets}
+    \item Enhanced the core NLU model for AWS Lex, improving intent recognition accuracy by 10\% through targeted fine-tuning, directly impacting product performance for end-users.
+    \item Deployed a production-ready XGBoost model on AWS SageMaker for a healthcare application, automating the detection of critical symptoms from streaming data.
+\end{bullets}
+\sectionsep
+
+%--------------------------------------------------------------
+%   Education
+%--------------------------------------------------------------
+\section{Education}
+\resumeHeading{University of Technology Nuremberg}{PhD. NLP}{Nuremberg, DE}{2026 – 2029} 
+\sectionsep
+
+% \begin{bullets}
+%     \item \textbf{Thesis:} Distributional Semantics Tracing: A Framework for Explaining Hallucinations in Large Language Models
+% \end{bullets}
+\resumeHeading{University of Aberdeen}{MSc. Artificial Intelligence}{Aberdeen, UK}{2024 – 2025} 
+\begin{bullets}
+    \item \textbf{Thesis:} Distributional Semantics Tracing: A Framework for Explaining Hallucinations in Large Language Models
+\end{bullets}
+% \sectionsep
+\sectionsep
+
+\resumeHeading{University of British Columbia}{BASc. ECE}{Vancouver, CA}{2018 - 2022} 
+% \sectionsep
+
+%--------------------------------------------------------------
+%   Skills
+%--------------------------------------------------------------
+% --- NEW, REDESIGNED SKILLS SECTION ---
+\section{Skills}
+\runsubsection{Languages} \hfill \descript{Python, C++, Java, SQL, Go, Swift} \\
+\runsubsection{AI/ML Frameworks} \hfill \descript{PyTorch, TensorFlow, JAX, Hugging Face, Scikit-learn, LangChain} \\
+\runsubsection{AI/ML Concepts} \hfill \descript{LLM Fine-Tuning (LoRA, QLoRA), RLHF, NLP, Computer Vision, MLOps} \\
+\runsubsection{Tools \& Platforms} \hfill \descript{AWS (SageMaker, S3, EC2), GCP, Docker, Kubernetes, Git, CI/CD, Vector DBs} \\
+\sectionsep
+
+%--------------------------------------------------------------
+%   Selected Publications
+%--------------------------------------------------------------
+\section{Selected Publications}
+\paperHeading{Date Fragments: A Hidden Bottleneck of Tokenization for Temporal Reasoning}
+{https://arxiv.org/abs/2505.16088}
+{EMNLP 2025}
+{\textbf{Gagan Bhatia}, Maxime Peyrard, Wei Zhao}
+
+\paperHeading{From RAG to Agentic RAG for Faithful Islamic Question Answering}
+{https://aclanthology.org/2026.findings-acl.1317/}
+{ACL 2026}
+{\textbf{Gagan Bhatia}, Hamdy Mubarak, Mustafa Jarrar, George Mikros, Fadi Zaraket, et al.}
+
+% \paperHeading{Fanar-Sadiq: A Multi-Agent Architecture for Grounded Islamic QA}
+% {https://aclanthology.org/2026.acl-industry.109/}
+% {ACL 2026 Industry Track}
+% {Ummar Abbas, Mourad Ouzzani, Mohamed Y. Eltabakh, Omar Sinan, \textbf{Gagan Bhatia}, et al.}
+
+
+\paperHeading{Swan: Dialect-Aware, Arabic-Centric Cross-Cultural Embedding Models and Benchmarks}
+{https://aclanthology.org/2025.findings-naacl.263/}
+{NAACL 2025}
+{\textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Abdellah El Mekki, Fakhraddin Alwajih, Muhammad Abdul-Mageed}
+% \paperHeading{DateLogicQA: Benchmarking Temporal Biases in Large Language Models}
+% {https://aclanthology.org/2025.naacl-srw.32/}
+% {NAACL 2025}
+% {\textbf{Gagan Bhatia}, Ming Ze Tang, Cristina Mahanta, Madiha Kazi}
+\paperHeading{FinTral: Powerful Multimodal Financial Large Language Models}
+{https://aclanthology.org/2024.findings-acl.774/}
+{ACL 2024}
+{\textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Hasan Cavusoglu, Muhammad Abdul-Mageed}
+
+% \paperHeading{Qalam: A Foundation Model for Arabic Optical Character and Handwriting Recognition}
+% {https://aclanthology.org/2024.arabicnlp-1.19/}
+% {ArabicNLP 2024}
+% {\textbf{Gagan Bhatia}, El Moatez Billah Nagoudi, Fakhraddin Alwajih, Muhammad Abdul-Mageed}
+% \paperHeading{Peacock: A Family of Arabic Multimodal Large Language Models and Benchmarks}
+% {https://aclanthology.org/2024.acl-long.689/}
+% {ACL 2024}
+% {Fakhraddin Alwajih, El Moatez Billah Nagoudi, \textbf{Gagan Bhatia}, Abdelrahman Mohamed, Muhammad Abdul-Mageed}
+% \sectionsep
+
+
+%--------------------------------------------------------------
+%   Leadership
+%--------------------------------------------------------------
+% \section{Leadership}
+% \runsubsection{\uppercase{Google DSC UBC}}\descript{ | President and Founder}\hfill\location{Canada | 2020 - 2022}\fakeNewLine
+% % \begin{bullets}
+% %     \item Founded the university chapter and grew it to 200+ members, leading a team to organize technical workshops on AI, ML, and Cloud technologies.
+% % \end{bullets}
+% \sectionsep
+% \runsubsection{\uppercase{Jack.Org}}\descript{ | Mental Health Advocate}\hfill\location{Canada | 2020 - 2024}\fakeNewLine
+% \begin{bullets}
+%     \item Demonstrated leadership and communication skills by delivering presentations to large student groups and organizing campus-wide wellness initiatives.
+% \end{bullets}
+
+\end{document}
